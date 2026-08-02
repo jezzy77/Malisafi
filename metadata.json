@@ -1,0 +1,6 @@
+{
+  "name": "Malisafi",
+  "description": "Malisafi is an upgraded classifieds marketplace with secure escrow protections, built-in safety guides, and identity verification.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
